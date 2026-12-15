@@ -81,8 +81,25 @@
       </td>
     </tr>
     <tr>
-      <td colspan="2">
+      <td colspan="2" align="center">
         <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%203/YourFristWebPage/YourFristWebPageImages/Title4.png" width="300" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+---------------------------------------------------------------------------------
+
+<div align="center">
+  <table>
+    <tr>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%203/YourFristWebPage/YourFristWebPageImages/OwnHTMLDocument2.png" width="500" />
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%203/YourFristWebPage/YourFristWebPageImages/OwnHTMLDocument1.png" width="500" />
       </td>
     </tr>
   </table>
