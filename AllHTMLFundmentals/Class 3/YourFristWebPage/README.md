@@ -6,7 +6,8 @@
   
   - <p align="justify">03.1.2)**".HTML" Refers To The Extension Of The File That Know Different Users , Developers , And Also Any Operating Systems That This Is HTML File...</p>
 
-<p align="justify">03.2)**When Writing Different HTML Codes Of Your Own HTML Document (Own Web Page) Must Follow Some Coding Formatting Rules , Or Coding Styling Rules To Write A Formatting HTML Codes , A Styling HTML Codes , And A Clean HTML Codes To Make Different HTML Codes Easy For Different Users , And Developers To Read , And Understand Different HTML Codes Of Your Own HTML Document (Own Web Page)... , <br />And Finally There Are Different Ways Of Formatting , Or Styling Different HTML Codes Like:</p>
+<p align="justify">03.2)**When Writing Different HTML Codes Of Your Own HTML Document (Own Web Page) Must Follow Some Coding Formatting Rules , Or Coding Styling Rules To Write A Formatting HTML Codes , A Styling HTML Codes , And A Clean HTML Codes To Make Different HTML Codes Easy For Different Users , And Developers To Read , And Understand Different HTML Codes Of Your Own HTML Document (Own Web Page)... , <br />
+  <strong>**And Finally There Are Different Ways Of Formatting , Or Styling Different HTML Codes Like:</strong></p>
 
   - <p align="justify">03.2.1)**Tab: It Is Mainly Used To Make A One Step Forward In Your Own HTML Document (Own Web Page) File...</p>
 
