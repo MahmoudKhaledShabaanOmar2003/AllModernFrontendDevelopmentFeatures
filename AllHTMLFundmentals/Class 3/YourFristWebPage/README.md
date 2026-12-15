@@ -19,3 +19,11 @@
 
   - <p align="justify">03.2.5)**Alt Shift Arrow Down: It Is Mainly Used To Make A Copy Of HTML Coding Line In The Bottom In Your Own HTML Document File...</p>
 
+---------------------------------------------------------------------------------------------------
+
+## 03.3)**Different HTML Elements From The HTML Language Are Called HTML Tags...
+
+---------------------------------------------------------------------------------------------------
+
+> [!Important Notes]
+> <p align="justify">**The Default Direction Of Your Own HTML Document (Own Web Page) Is LTR (Left To Right) When Rendering In Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC...</p>
