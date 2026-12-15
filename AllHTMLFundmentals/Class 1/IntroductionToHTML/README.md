@@ -7,3 +7,14 @@
 ----------------------------------------------------------------------------
 
 **01.2)HTML Is Not A Programming Language , But It Is Markup Language , Because It Is Mainly Used To Build The Structure Of Your Own HTML Document (Own Web Page)...**
+
+-----------------------------------------------------------------------------
+
+<p align="justify"><strong>01.2)HTML Is A Standard Language , Because You Can Not Replace HTML Language With Any Language To Build The Structure Of Your Own HTML Document (Own Web Page)... , Because Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC Understand HTML Language Only To Build The Structure Of Your Own HTML Document (Own Web Page) Like Java Script (JS) Language...</strong></p>
+
+-----------------------------------------------------------------------------
+
+**01.3)HTML Language Has More Than One Versions Like HTML V3 , HTML V4 , And Finally HTML V5...**
+
+------------------------------------------------------------------------------
+
