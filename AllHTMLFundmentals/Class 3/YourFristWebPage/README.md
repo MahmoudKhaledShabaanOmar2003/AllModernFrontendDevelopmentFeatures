@@ -40,3 +40,51 @@
     - <p align="justify">03.4.1.2)**&lt;HTML&gt; Contains Two Important HTML Tags Like &lt;HEAD&gt; , And &lt;BODY&gt;...&lt;/HTML&gt;</p>
     
     - <p align="justify">03.4.1.3)**&lt;HTML&gt;It Is The Main , And Frist HTML Tag To Build The Structure Of Your Own HTML Document (Own Web Page)...&lt;/HTML&gt;</p>
+
+-----------------------------------------------------------------------------------------------------------
+
+  - <p align="justify">03.4.2)**&lt;HEAD&gt; Is A Nested HTML Tag , It Refers To A Collection Of The Meta Data For Your Own HTML Document (Own Web Page) To Know Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC How To Archive , Or Render Your Own HTML Document (Own Web Page)...&lt;/HEAD&gt;</p>
+
+    - <p align="justify">03.4.2.1)**&lt;HEAD&gt; Is The Second Nested HTML Tag To Build The Main Structure Of Your Own HTML Document (Own Web Page)...&lt;/HEAD&gt;</p>
+
+    - <p align="justify">03.4.2.2)**Different HTML Contents Inside &lt;HEAD&gt; HTML Tag Does Not Appear For Different Users When Rendering , Or Archiving Your Own HTML Document (Own Web Page) In Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC...</p>
+
+    - <p align="justify">03.4.2.3)**Meta Data: It Refers To Different Instructions (Information About Information) For Your Own HTML Document (Own Web Page) To Know Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC How To Archive , Or Render Your Own HTML Document (Own Web Page)...</p>
+
+----------------------------------------------------------------------------------------------------------------
+
+  - <p align="justify">03.4.3)**&lt;BODY&gt; Is A Nested HTML Tag , It Refers To The Body Of Your Own HTML Document (Own Web Page) , It Is The Content Of Your Own HTML Document (Own Web Page)...&lt;/BODY&gt;</p>
+
+    - <p align="justify">03.4.3.1)**&lt;BODY&gt; Is The Visible Part Of Your Own HTML Document (Own Web Page) For Different Users...&lt;/BODY&gt;</p>
+
+------------------------------------------------------------------------------------------------------------------
+
+  - <p align="justify">03.4.4)**&lt;TITLE&gt; Is A Nested HTML Tag , It Refers To The Title Of Your Own HTML Document (Own Web Page)...&lt;/TITLE&gt;</p>
+
+    - <p align="justify">03.4.4.1)**&lt;TITLE&gt; Must Use Inside The &lt;HEAD&gt; HTML Tag Inside Your Own HTML Document (Own Web Page)...&lt;TITLE&gt;</p>
+
+    - <p align="justify">03.4.4.2)**&lt;TITLE&gt; Does Not Appear In Your Own HTML Document (Own Web Page) But It Appears In The Searching Tab In The Top Left Any Browsers Like Google Chrome , Firefox Developer Edition , Or ETC , And Appearing In The Searching Result In Different Browsers Like Google Chrome , Firefox Developer Edition Also...&lt;/TITLE&gt;</p>
+
+<div align="center">
+  <table>
+    <tr>
+      <td colspan="2">
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%203/YourFristWebPage/YourFristWebPageImages/Title1.png" width="600" />
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%203/YourFristWebPage/YourFristWebPageImages/Title2.png width="400" />
+      </td>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%203/YourFristWebPage/YourFristWebPageImages/Title3.png" width="200" />
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2">
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%203/YourFristWebPage/YourFristWebPageImages/Title4.png" width="300" />
+      </td>
+    </tr>
+  </table>
+</div>
+----------------------------------------------------------------------------------------------------------------------
