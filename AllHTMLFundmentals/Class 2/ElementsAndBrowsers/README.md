@@ -41,14 +41,11 @@
 
 ----------------------------------------------------------------------------------------------------
 
-<p align="justify"><strong>01.5)**Web Accessibility: </strong>It Refers To <strong>The Practice Of Designing , And Developing</strong> Of Different <strong>Websites , And Web Applications...</strong> So That Everyone Can Use Them Including <strong>People With Disabilities...</strong></p>
+<p align="justify"><strong>02.5)**Web Accessibility: </strong>It Refers To <strong>The Practice Of Designing , And Developing</strong> Of Different <strong>Websites , And Web Applications...</strong> So That Everyone Can Use Them Including <strong>People With Disabilities...</strong></p>
 
 <div align="center">
 <table>
   <tr>
-    <td>
-        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%202/ElementsAndBrowsers/ElementsAndBrowsersImages/WebAccessibilityImage1.jpeg" width="250" />
-    </td>
     <td>
         <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%202/ElementsAndBrowsers/ElementsAndBrowsersImages/WebAccessibilityImage1.jpeg" width="250" />
     </td>
