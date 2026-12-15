@@ -74,7 +74,7 @@
     </tr>
     <tr>
       <td>
-        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%203/YourFristWebPage/YourFristWebPageImages/Title2.png width="400" />
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%203/YourFristWebPage/YourFristWebPageImages/Title2.png" width="400" />
       </td>
       <td>
         <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%203/YourFristWebPage/YourFristWebPageImages/Title3.png" width="200" />
@@ -87,4 +87,3 @@
     </tr>
   </table>
 </div>
-----------------------------------------------------------------------------------------------------------------------
