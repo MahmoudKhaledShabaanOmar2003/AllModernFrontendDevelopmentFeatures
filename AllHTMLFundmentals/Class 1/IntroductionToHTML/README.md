@@ -18,3 +18,6 @@
 
 ------------------------------------------------------------------------------
 
+<div align="center">
+  <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%201/IntroductionToHTML/IntroductionToHTMLImages/HTMLV4VSHTMLV5.jpeg" width="500" />
+</div>
