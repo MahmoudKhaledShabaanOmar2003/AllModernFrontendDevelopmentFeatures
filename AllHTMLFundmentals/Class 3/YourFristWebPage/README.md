@@ -25,5 +25,5 @@
 
 ---------------------------------------------------------------------------------------------------
 
-> [!Important Notes]
+> ![Important Notes]
 > <p align="justify">**The Default Direction Of Your Own HTML Document (Own Web Page) Is LTR (Left To Right) When Rendering In Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC...</p>
