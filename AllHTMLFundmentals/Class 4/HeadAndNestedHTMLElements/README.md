@@ -99,3 +99,58 @@
 
 ------------------------------------------------------------------------------------------------------------
 
+  - <p align="justify">04.4.5)**&lt;META name="viewport" content="width=device-width , initial-scale=1.0" /&gt;</p>
+
+    - <p align="justify">04.4.5.1)**The Viewport Meta Data Is Mainly Used To Make Your Own HTML Document (Own Web Page) Responsive In Different Screens Like Smart Phones , Laptops , Personal Computers (PCS) , And More When Making CSS Styling , Or CSS Decorations By Using Any CSS Library Like BootStrapCSS , Or TailwindCSS...</p>
+
+    - <p align="justify">04.4.5.2)**The Viewport Meta Data Does Not Appear For Different Users In Your Own HTML Document (Own Web Page)...</p>
+
+    - <p align="justify">04.4.5.3)**The Viewport Meta Data Appears In The View Page Source Of Your Own HTML Document (Own Web Page)...</p>
+
+---------------------------------------------------------------------------------------------------------------
+
+  - <p align="justify">04.4.6)**&lt;META charset="Determine A Specific Characters Encoding..." /></p>
+
+    - <p align="justify">04.4.6.1)**The Charset Meta Data Refers To The Character Set Meta Data , It Is Mainly Used To Specify , Or Determine A Specific Encoding Characters Like Alphabetic Characters , Symbols , Numeric Characters , And Finally Special Characters...</p>
+
+    - <p align="justify">04.4.6.2)**The Charset Meta Data Is Mainly Used To Determine A Specific Characters Encoding In Your Own HTML Document (Own Web Page)...</p>
+
+    - <p align="justify">04.4.6.3)**The Charset Meta Data Does Not Appear In Your Own HTML Document (Own Web Page) For Different Users...</p>
+
+    - <p align="justify">04.4.6.4)**The Charset Meta Data Appears For Different Users In The View Page Source Of Your Own HTML Document (Own Web Page)...</p>
+
+    - <p align="justify">04.4.6.5)**There Are Different Values Of The Charset Meta Data For Encoding Different Characters For Your Own HTML Document (Own Web Page) Like:</p>
+
+      - <p align="justify">04.4.6.5.1)**&lt;META charset="ISO-8859-1" /&gt;</p>
+
+              <div align="center">
+          <table>
+            <tr>
+              <td>
+                <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%204/HeadAndNestedHTMLElements/HeadAndNestedHTMLElementsImages/Charset1%20(2).png" width="300" />
+              </td>
+              <td>
+                <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%204/HeadAndNestedHTMLElements/HeadAndNestedHTMLElementsImages/Charset1%20(1).png" width="300" />
+              </td>
+            </tr>
+          </table>
+        </div>
+
+        - <p align="justify">04.4.6.5.2)**It Determines A Specific Characters Encoding In Your Own HTML Document (Own Web Page) Like English Characters , Symbols , Special Characters , And Finally It Does Not Support Arabic Characters...</p>
+
+      - <p align="justify">04.4.6.5.2)**&lt;META charset="UTF-8" />&gt;</p>
+
+        - <p align="justify">04.4.6.5.2.2)**It Determines A Specific Characters Encoding In Your Own HTML Document (Own Web Page) Like English Characters , Symbols , Special Characters , And Finally Arabic Characters...</p>
+
+        <div align="center">
+          <table>
+            <tr>
+              <td>
+                <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%204/HeadAndNestedHTMLElements/HeadAndNestedHTMLElementsImages/Charset1%20(4).png" width="300" />
+              </td>
+              <td>
+                <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%204/HeadAndNestedHTMLElements/HeadAndNestedHTMLElementsImages/Charset1%20(3).png" width="300" />
+              </td>
+            </tr>
+          </table>
+        </div>
