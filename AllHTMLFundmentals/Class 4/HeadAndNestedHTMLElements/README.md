@@ -20,12 +20,13 @@
 
   - <p align="justify">04.2.1)**&lt;META /&gt; Is A Self-Closing HTML Tag , Empty HTML Tag , Or Void HTML Tag , It Contains Different Instructions (Information About Information) For Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC...</p>
 
-  - <p align="justify">04.2.2)**&lt;META /&gt; HTML Tag Is Called A Self-Closing Tag , Because There Is No Closing-Tag For The &lt;META /&gt; HTML Tag , But &lt;META /&gt; HTML Tag Closing Itself...</p>
+    - <p align="justify">04.2.1.1)**&lt;META /&gt; HTML Tag Is Called A Self-Closing Tag , Because There Is No Closing-Tag For The &lt;META /&gt; HTML Tag , But &lt;META /&gt; HTML Tag Closing Itself...</p>
 
-  - <p align="justify">04.2.3)**There Is No Any HTML Contents Inside &lt;META /&gt; HTML Tag In Your Own HTML Document (Own Web Page) But It Contains Different Instructions , Or Information About Information For Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC To Know Different Browsers Like Google Chrome , Firefox Developer Edition How To Archive , Or Render Your Own HTML Document (Own Web Page)... For This Reason &lt;META /&gt; HTML Tag Called A Self-Closing Tag...</p>
+    - <p align="justify">04.2.1.2)**There Is No Any HTML Contents Inside &lt;META /&gt; HTML Tag In Your Own HTML Document (Own Web Page) But It Contains Different Instructions , Or Information About Information For Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC To Know Different Browsers Like Google Chrome , Firefox Developer Edition How To Archive , Or Render Your Own HTML Document (Own Web Page)... For This Reason &lt;META /&gt; HTML Tag Called A Self-Closing Tag...</p>
 
-  - <p align="justify">04.2.4)**It Does Not Return Any Contents For Any Users Of Your Own HTML Document (Own Web Page) , For This Reason &lt;META /&gt; Called A Void Tag...</p>
+    - <p align="justify">04.2.1.3)**It Does Not Return Any Contents For Any Users Of Your Own HTML Document (Own Web Page) , For This Reason &lt;META /&gt; Called A Void Tag...</p>
 
 -----------------------------------------------------------------------------------
 
 ### 04.3)**There Are Different Types Of HTML Attributes , You Must Use Inside &lt;HEAD&gt; Like:
+
