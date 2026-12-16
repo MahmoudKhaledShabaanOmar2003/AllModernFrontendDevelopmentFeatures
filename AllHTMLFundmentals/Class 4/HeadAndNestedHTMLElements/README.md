@@ -30,3 +30,37 @@
 
 ### 04.3)**There Are Different Types Of HTML Attributes , You Must Use Inside &lt;HEAD&gt; Like:
 
+  - <p align="justify">04.3.1)**Name: It Is A Global HTML Attribute From The HTML Language That Mainly Used To Add The Name Of The Meta Data... Like &lt;META name="Name Of The Meta Data..." /&gt;...</p>
+
+  - <p align="justify">04.3.2)**Content: It Is A Global HTML Attribute From The HTML Language That Mainly Used To Add The Content Of The Meta Data... Like &lt;META content="Content Of The Meta Data..."/&gt;...</p>
+
+  - <p align="justify">04.3.3)**Charset: It Is An Element HTML Attribute From The HTML Language , It Refers To The Characters Set , That Mainly Used To Specify Specific Characters Encoding In Your Own HTML Document (Own Web Page)...</p>
+
+--------------------------------------------------------------------------------------
+
+#### 04.4)**There Are Different Types Of The Meta Data For Your Own HTML Document (Own Web Page) Like:
+
+  - <p align="justify">04.4.1)**&lt;META name="description" content="This Is Description Of Your Own HTML Document..." /&gt;</p>
+
+    - <p align="justify">04.4.1.1)**This Meta Is Mainly Used To Add The Description Meta Data For Your Own HTML Document (Own Web Page)...</p>
+
+    - <p align="justify">04.4.1.2)**The Description Meta Data Does Not Appear For Different Users Of Your Own HTML Document (Own Web Page)...</p>
+
+    - <p align="justify">04.4.1.3)**The Description Meta Data Appears In The Searching Result In Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC When Searching About Your Own HTML Document (Own Web Page) In Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC...</p>
+
+    - <p align="justify">04.4.1.4)**The Description Meta Data Makes Your Own HTML Document (Own Web Page) SEO Friendly To Appear In The Frist Searching Results In Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC...</p>
+
+<table align="center">
+  <tr>
+      <td>
+    <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%204/HeadAndNestedHTMLElements/HeadAndNestedHTMLElementsImages/DescriptionMetaData.png" width="500" />
+  </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%204/HeadAndNestedHTMLElements/HeadAndNestedHTMLElementsImages/Description.png" width="500" />
+    </td>
+  </tr>
+</table>
+
+------------------------------------------------------------------------------------------------
