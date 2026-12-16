@@ -64,3 +64,38 @@
 </table>
 
 ------------------------------------------------------------------------------------------------
+
+  - <p align="justify">04.4.2)**&lt;META name="keywords" content="Own HTML Document , Own , HTML , Document , Own HTML , HTML Document , Own Document" /&gt;</p>
+
+    - <p align="justify">04.4.2.1)**This Is Mainly Used To Add Different Keywords About Your Own HTML Document (Own Web Page) In Different Browsers Like Google Chrome , Firefox Developer Edition...</p>
+
+    - <p align="justify">04.4.2.2)**The Keywords Meta Data Does Not Appear For Different Users Of Your Own HTML Document (Own Web Page) But It Appears In The View Page Source Of Your Own HTML Document (Own Web Page) In Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC...</p>
+
+    - <p align="justify">04.4.2.3)**The Keywords Meta Data Makes Your Own HTML Document (Own Web Page) SEO Friendly , This Means That Your Own HTML Document (Own Web Page) Appears In The Frist Searching Results...</p>
+
+<div align="center">
+  <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%204/HeadAndNestedHTMLElements/HeadAndNestedHTMLElementsImages/KeywordsMetaData.png" width="500" />
+</div>
+
+---------------------------------------------------------------------------------------------------
+
+  - <p align="justify">04.4.3)**&lt;META name="author" content="Author Of Your Own HTML Document..." /&gt;</p>
+
+    - <p align="justify">04.4.3.1)**The Author Meta Data Is Mainly Used To Add The Author Name Of Your Own HTML Document (Own Web Page)...</p>
+
+    - <p align="justify">04.4.3.2)**The Author Meta Data Does Not Appear In Your Own HTML Document (Own Web Page) For Different Users Of Your Own HTML Document (Own Web Page)...</p>
+
+    - <p align="justify">04.4.3.3)**The Author Meta Data Appears In The View Page Source Of Your Own HTML Document (Own Web Page)...</p>
+
+------------------------------------------------------------------------------------------------------
+
+  - <p align="justify">04.4.4)**&lt;name="developer" content="Developer Of Your Own HTML Document" /&gt;</p>
+
+    - <p align="justify">04.4.4.1)**The Developer Meta Data Is Mainly Used To Add The Developer Name Of Your Own HTML Document (Own Web Page)...</p>
+
+    - <p align="justify">04.4.4.2)**The Developer Meta Data Does Not Appear In Your Own HTML Document (Own Web Page) For Different Users Of Your Own HTML Document (Own Web Page)...</p>
+
+    - <p align="justify">04.4.4.3)**The Developer Meta Data Appears In The View Page Source Of Your Own HTML Document (Own Web Page)...</p>
+
+------------------------------------------------------------------------------------------------------------
+
