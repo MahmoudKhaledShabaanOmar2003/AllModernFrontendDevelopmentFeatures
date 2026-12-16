@@ -154,3 +154,30 @@
             </tr>
           </table>
         </div>
+
+----------------------------------------------------------------------------------------------------
+
+<p align="justify">04.5)**&lt;STYLE&gt; Is A Nested HTML Tag , It Refers To Different CSS Styling , Or CSS Decoration For Your Own HTML Document (Own Web Page)...&lt;/STYLE&gt;</p>
+
+  - <p align="justify">04.5.1)**It Contains Different Internal CSS Styling Codes , Or External CSS Styling Codes...</p>
+
+  - <p align="justify">04.5.2)**It Does Not Appear For Different Users Of Your Own HTML Document (Own Web Page) But It Appears For Different Users Of Your Own HTML Document When Opening The View Page Source Of Your Own HTML Document (Own Web Page)...</p>
+
+  - <p align="justify">04.5.3)**It Is A Collection Of Instructions (Different CSS Styling , Or Different CSS Decorations) For Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC To Know How To Style , Or Decorate Your Own HTML Document (Own Web Page)...</p>
+
+  - <p align="justify">04.5.4)**It Is Mainly Used To Make An Internal CSS Styling Codes , Or External CSS Styling Codes Inside Your Own HTML Document (Own Web Page)...</p>
+
+<div align="center">
+  <table>
+    <tr>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%204/HeadAndNestedHTMLElements/HeadAndNestedHTMLElementsImages/Style%20(1).png" width="300" />
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%204/HeadAndNestedHTMLElements/HeadAndNestedHTMLElementsImages/Style%20(2).png" width="300" />
+      </td>
+    </tr>
+  </table>
+</div>
