@@ -89,7 +89,7 @@
 
 ------------------------------------------------------------------------------------------------------
 
-  - <p align="justify">04.4.4)**&lt;name="developer" content="Developer Of Your Own HTML Document" /&gt;</p>
+  - <p align="justify">04.4.4)**&lt;META name="developer" content="Developer Of Your Own HTML Document" /&gt;</p>
 
     - <p align="justify">04.4.4.1)**The Developer Meta Data Is Mainly Used To Add The Developer Name Of Your Own HTML Document (Own Web Page)...</p>
 
