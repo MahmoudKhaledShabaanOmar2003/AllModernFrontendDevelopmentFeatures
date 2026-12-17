@@ -50,7 +50,7 @@
       </tr>
       <tr>
         <td colspan="2">
-          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%206/HTMLDoctypeStandardAndQuirks/DifferentDOCTYPEImages/HTMLDoctypeV5%20(1).png" height="400" width="700" />
+          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%206/HTMLDoctypeStandardAndQuirks/DifferentDOCTYPEImages/HTMLDoctypeV5%20(1).png" height="40" width="700" />
         </td>
       </tr>
     </table>
