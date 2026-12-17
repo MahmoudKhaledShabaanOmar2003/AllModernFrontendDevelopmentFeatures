@@ -23,15 +23,15 @@
   <table>
     <tr>
       <td>
-        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%206/HTMLDoctypeStandardAndQuirks/DifferentDOCTYPEImages/HTMLDoctypeV4%20(3).png" width="350" />
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%206/HTMLDoctypeStandardAndQuirks/DifferentDOCTYPEImages/HTMLDoctypeV4%20(3).png" width="350" height="350" />
       </td>
       <td>
-        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%206/HTMLDoctypeStandardAndQuirks/DifferentDOCTYPEImages/HTMLDoctypeV4%20(2).png" width="350" />
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%206/HTMLDoctypeStandardAndQuirks/DifferentDOCTYPEImages/HTMLDoctypeV4%20(2).png" width="350" height="350" />
       </td>
     </tr>
     <tr>
       <td colspan="2">
-        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%206/HTMLDoctypeStandardAndQuirks/DifferentDOCTYPEImages/HTMLDoctypeV4%20(1).png" width="700" height="400" />
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%206/HTMLDoctypeStandardAndQuirks/DifferentDOCTYPEImages/HTMLDoctypeV4%20(1).png" width="700" height="500" />
       </td>
     </tr>
   </table>
@@ -42,15 +42,15 @@
     <table>
       <tr>
         <td>
-          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%206/HTMLDoctypeStandardAndQuirks/DifferentDOCTYPEImages/HTMLDoctypeV5%20(3).png" width="350" />
+          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%206/HTMLDoctypeStandardAndQuirks/DifferentDOCTYPEImages/HTMLDoctypeV5%20(3).png" width="350" height="350"/>
         </td>
         <td>
-          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%206/HTMLDoctypeStandardAndQuirks/DifferentDOCTYPEImages/HTMLDoctypeV5%20(2).png" width="350" />
+          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%206/HTMLDoctypeStandardAndQuirks/DifferentDOCTYPEImages/HTMLDoctypeV5%20(2).png" width="350" height="350" />
         </td>
       </tr>
       <tr>
         <td colspan="2">
-          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%206/HTMLDoctypeStandardAndQuirks/DifferentDOCTYPEImages/HTMLDoctypeV5%20(1).png" height="40" width="700" />
+          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%206/HTMLDoctypeStandardAndQuirks/DifferentDOCTYPEImages/HTMLDoctypeV5%20(1).png" height="500" width="700" />
         </td>
       </tr>
     </table>
