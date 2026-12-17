@@ -175,15 +175,15 @@
         </td>
       </tr>
       <tr>
-                <td>
-          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%204/HeadAndNestedHTMLElements/HeadAndNestedHTMLElementsImages/Script%20(2).png" width="300" />
+                <td width="450">
+          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%204/HeadAndNestedHTMLElements/HeadAndNestedHTMLElementsImages/Script%20(2).png" align="center" width="300" />
           <br />
           <p align="justify" style="width: 450px">In This Image When Clicking In Any Position In The Body Of The Browser Of Your Own HTML Document (Own Web Page) , At The Frist Appears Alert For Different Users Of Your Own HTML Document (Own Web Page) That Tells You "مش ب اللمس في حاجه اسمها بوج"...</p>
         </td>
       </tr>
       <tr>
-        <td>
-          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%204/HeadAndNestedHTMLElements/HeadAndNestedHTMLElementsImages/Script%20(1).png" width="300" />
+        <td width="450>
+          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%204/HeadAndNestedHTMLElements/HeadAndNestedHTMLElementsImages/Script%20(1).png" width="300" align="center" />
           <br />
           <p align="justify" style="width: 450px">In This Image When Clicking In Any Position In The Body Of The Browser Of Your Own HTML Document (Own Web Page) , It Changes The Color From #009 To teal , And The Background-Color From #09c To Tomato...</p>
         </td>
