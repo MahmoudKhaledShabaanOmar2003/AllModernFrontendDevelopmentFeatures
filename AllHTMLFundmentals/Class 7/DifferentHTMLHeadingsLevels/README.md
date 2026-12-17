@@ -26,7 +26,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-> [!Tip]
+> [!Warning]
 > <p align="justify">By Coding , You Can Repeat &lt;H1&gt; Nested HTML Tag More Than One Use In The Same Own HTML Document (Own Web Page) , But It Is Not Logic , Because Mainly &lt;H1&gt; Refers To The Main Heading Of Your Own HTML Document (Own Web Page) , And It Is Not Logical To Make A More Than One Main Heading In The Same HTML Document (Same Web Page)...</p>
 
 ---------------------------------------------------------------------------------------------------------------------------
