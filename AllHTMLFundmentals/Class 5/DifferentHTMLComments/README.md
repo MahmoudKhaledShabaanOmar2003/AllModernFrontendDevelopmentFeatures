@@ -1,0 +1,21 @@
+# 05)**Different HTML Comments:
+
+<p align="justify"><strong>05.1)**HTML Comment: </strong>Is Mainly Used To Make A Comment In Your Own HTML Document (Own Web Page)...</p>
+
+<p align="justify"><strong>05.2)**HTML Comment: </strong>Is Mainly Used As A Tool Tip To Make A Notice , Or Tip For You , Different Users , And Different Developers Also About The Main Purpose Of Using This HTML Code Line...</p>
+
+<p align="justify"><strong>05.3)**HTML Comment: </strong>Does Not Appear For Different Users When Rendering Your Own HTML Document (Own Web Page) In Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC...</p>
+
+<p align="justify"><strong>05.4)**HTML Comment: </strong>Appears For Different Users In The View Page Source Of Your Own HTML Document (Own Web Page) When Rendering , Or Archiving Your Own HTML Document (Own Web Page) In Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC...</p>
+
+<p align="justify"><strong>05.5)**There Are Different Comments From The HTML Language Like:</strong></p>
+
+  - <p align="justify">05.5.1)**&lt;!-- Single Line Comment --&gt;: This Is Mainly Used To Make A Single Line Comment In Your Own HTML Document (Own Web Page)...: Control (CTRL) + "حرف ال "ظ</p>
+
+  - <p align="justify">05.5.2)**&lt;!--
+    This Is A Comment Line One...
+    This Is A Comment Line Two...
+    This Is A Comment Line Three...
+    --&gt; 
+    This Is Mainly Used To Make A Multiple Lines Of Comments In Your Own HTML Document (Own Web Page)...
+  </p>
