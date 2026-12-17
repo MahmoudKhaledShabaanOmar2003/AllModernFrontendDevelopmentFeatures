@@ -30,7 +30,7 @@
       </td>
     </tr>
     <tr>
-      <td>
+      <td colspan="2">
         <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%206/HTMLDoctypeStandardAndQuirks/DifferentDOCTYPEImages/HTMLDoctypeV4%20(1).png" width="700" />
       </td>
     </tr>
@@ -49,7 +49,7 @@
         </td>
       </tr>
       <tr>
-        <td>
+        <td colspan="2">
           <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%206/HTMLDoctypeStandardAndQuirks/DifferentDOCTYPEImages/HTMLDoctypeV5%20(1).png" width="700" />
         </td>
       </tr>
