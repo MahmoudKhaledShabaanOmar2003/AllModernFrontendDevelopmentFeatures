@@ -170,22 +170,22 @@
   <div align="center">
     <table>
       <tr>
-        <td>
+        <td align="center">
           <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%204/HeadAndNestedHTMLElements/HeadAndNestedHTMLElementsImages/Script%20(3).png" width="300" />
         </td>
       </tr>
       <tr>
-                <td width="450">
-          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%204/HeadAndNestedHTMLElements/HeadAndNestedHTMLElementsImages/Script%20(2).png" align="center" width="300" />
+                <td width="400" align="center">
+          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%204/HeadAndNestedHTMLElements/HeadAndNestedHTMLElementsImages/Script%20(2).png" width="300" />
           <br />
-          <p align="justify" style="width: 450px">In This Image When Clicking In Any Position In The Body Of The Browser Of Your Own HTML Document (Own Web Page) , At The Frist Appears Alert For Different Users Of Your Own HTML Document (Own Web Page) That Tells You "مش ب اللمس في حاجه اسمها بوج"...</p>
+          <p align="justify">In This Image When Clicking In Any Position In The Body Of The Browser Of Your Own HTML Document (Own Web Page) , At The Frist Appears Alert For Different Users Of Your Own HTML Document (Own Web Page) That Tells You "مش ب اللمس في حاجه اسمها بوج"...</p>
         </td>
       </tr>
       <tr>
-        <td width="450>
-          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%204/HeadAndNestedHTMLElements/HeadAndNestedHTMLElementsImages/Script%20(1).png" width="300" align="center" />
+        <td width="400" align="center">
+          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%204/HeadAndNestedHTMLElements/HeadAndNestedHTMLElementsImages/Script%20(1).png" width="300" />
           <br />
-          <p align="justify" style="width: 450px">In This Image When Clicking In Any Position In The Body Of The Browser Of Your Own HTML Document (Own Web Page) , It Changes The Color From #009 To teal , And The Background-Color From #09c To Tomato...</p>
+          <p align="justify">In This Image When Clicking In Any Position In The Body Of The Browser Of Your Own HTML Document (Own Web Page) , It Changes The Color From #009 To teal , And The Background-Color From #09c To Tomato...</p>
         </td>
       </tr>
     </table>
