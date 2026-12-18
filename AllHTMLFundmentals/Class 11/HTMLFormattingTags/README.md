@@ -41,4 +41,41 @@
 > [!Important]
 > <p align="justify"><strong>The Main Difference Between &lt;B&gt; , And &lt;STRONG&gt; Is &lt;B&gt; Mainly Used For Bold Text Without Any Importance Like The Name Of The Author Of The Article , But &lt;STRONG&gt; Mainly Used For Bold Text With Any Importance Like If You Want To Get An English Book From British Website , But There Is A Important Note In A Bold Text That Notice That This Book Is Not Exporting To The Egypt...</strong></p>  
 
-  - <p align="justify">11.2.3)**</p>
+  - <p align="justify">11.2.3)**&lt;I&gt; Is A Nested HTML Tag , It Refers To An Italic Text , It Is Mainly Used To Make An Italic Text Without Any Importance In Your Own HTML Document (Own Web Page)... , It Is Mainly Used In The Wisdom Text...&lt;/I&gt;</p>
+
+  - <p align="justify">11.2.4)**&lt;EM&gt; Is A Nested HTML Tag , It Refers To An Emphasized Text , It Is Mainly Used To Make An Emphasized Text With Importance In Your Own HTML Document (Own Web Page)... , It Is Mainly Used In The Wisdom Text...&lt;EM&gt;</p>
+
+<div class="align">
+  <table>
+    <tr>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/I.png" width="300" />
+      </td>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/I%20(1).png" width="300" />
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/EM%20(2).png" width="300" />
+      </td>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/I%20(1).png" width="300" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+  - <p align="justify"><strong>**&lt;I&gt; , And &lt;EM&gt; Has A CSS Custom Styling , Or A CSS Custom Decorations From The User Agent Stylesheet (UA Stylesheet) From Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC Like Display: Inline; Font-Style: Italic;...</strong></p>
+
+<div align="center">
+  <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/I%20(2).png" width="400" />
+</div>
+
+<div align="center">
+  <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/EM%20(1).png" width="400" />
+</div>
+
+> [!Important]
+> <p align="justify"><strong>**The Main Difference Between &lt;I&gt; , And &lt;EM&gt; , &lt;I&gt; Is Mainly Used To Add An Italic Text Without Any Importance Like If You Want To Add The Name Of The Author Of Different Articles In Your Own HTML Document (Own Web Page) In Italic Text , But &lt;EM&gt; Is Mainly Used To Add An Emphasized Text With Importance Like If You Have A Note That Notice In English Book Website That Notice That Must Not Buy This Book , Because It Is Not Exporting To Egypt...</strong></p>
+
