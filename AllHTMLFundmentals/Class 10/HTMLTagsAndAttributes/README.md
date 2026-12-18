@@ -24,4 +24,22 @@
 
     - <p align="justify">10.3.1.2)**Element HTML Attribute Refers To Different HTML Attributes That Can Use Elementary In A Specific HTML Tags From The HTML Language , Not For All Different HTML Tags From The HTML Language...</p>
 
-    ----------------------------------------------------------------------------------
+----------------------------------------------------------------------------------
+
+<div align="center">
+  <table>
+    <tr>
+      <td colspan="2">
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2010/HTMLTagsAndAttributes/DifferentHTMLTagsAndHTMLImages/HTMLElementsAndAttributes1%20(1).png" width="500" />
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2010/HTMLTagsAndAttributes/DifferentHTMLTagsAndHTMLImages/HTMLElementsAndAttributes1%20(2).png" width="250" />
+      </td>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2010/HTMLTagsAndAttributes/DifferentHTMLTagsAndHTMLImages/HTMLElementsAndAttributes1%20(3).png" width="250" />
+      </td>
+    </tr>
+  </table>
+</div>
