@@ -18,12 +18,24 @@
           <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/B%20(1).png" width="300" />
         </td>
       </tr>
+      <tr>
+        <td>
+          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/Strong%20(1).png" width="300" />
+        </td>
+        <td>
+          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/B%20(1).png" width="300" />
+        </td>
+      </tr>
     </table>
   </div>
     - <p align="justify"><strong>**&lt;B&gt; , And &lt;STRONG&gt; Has A Custom CSS Styling , Or A Custom CSS Decorations From The User Agent Stylesheet (UA Stylesheet) From Different Browsers Like Google Chrome , Firefox Developer Edition Like Display: Inline ; Font-Weight: Bold;...</strong></p>
 
 <div align="center">
   <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/B%20(3).png" width="500" />
+</div>
+
+<div align="center">
+  <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/Strong%20(2).png" width="500" />
 </div>
 
 > [!Important]
