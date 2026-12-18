@@ -13,10 +13,10 @@
     </tr>
     <tr>
       <td>
-        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%208/HTMLSyntaxsAndTests/HTMLSyntaxesAndTestsImages/HTMLSyntaxsAndTests1%20(3).png" width="350" height="350" />
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%208/HTMLSyntaxsAndTests/HTMLSyntaxesAndTestsImages/HTMLSyntaxsAndTests1%20(3).png" width="350" height="500" />
       </td>
       <td>
-        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%208/HTMLSyntaxsAndTests/HTMLSyntaxesAndTestsImages/HTMLSyntaxsAndTests1%20(2).png" width="350" height="350" />
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%208/HTMLSyntaxsAndTests/HTMLSyntaxesAndTestsImages/HTMLSyntaxsAndTests1%20(2).png" width="350" height="500" />
       </td>
     </tr>
   </table>
