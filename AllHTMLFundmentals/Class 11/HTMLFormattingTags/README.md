@@ -15,7 +15,7 @@
           <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/B%20(2).png" width="300" />
         </td>
         <td>
-          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/B%20(3).png" width="300" />
+          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/B%20(1).png" width="300" />
         </td>
       </tr>
     </table>
@@ -23,7 +23,7 @@
     - <p align="justify"><strong>**&lt;B&gt; , And &lt;STRONG&gt; Has A Custom CSS Styling , Or A Custom CSS Decorations From The User Agent Stylesheet (UA Stylesheet) From Different Browsers Like Google Chrome , Firefox Developer Edition Like Display: Inline ; Font-Weight: Bold;...</strong></p>
 
 <div align="center">
-  <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/B%20(1).png" width="500" />
+  <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/B%20(3).png" width="500" />
 </div>
 
 > [!Important]
