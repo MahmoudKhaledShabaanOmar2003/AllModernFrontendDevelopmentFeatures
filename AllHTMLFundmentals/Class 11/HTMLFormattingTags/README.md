@@ -45,7 +45,7 @@
 
   - <p align="justify">11.2.4)**&lt;EM&gt; Is A Nested HTML Tag , It Refers To An Emphasized Text , It Is Mainly Used To Make An Emphasized Text With Importance In Your Own HTML Document (Own Web Page)... , It Is Mainly Used In The Wisdom Text...&lt;EM&gt;</p>
 
-<div class="align">
+<div align="center">
   <table>
     <tr>
       <td>
