@@ -14,6 +14,24 @@
 
   - <p align="justify">07.6)**&lt;H6&gt; Is A Nested HTML Tag , It Refers To The Last Heading Level , It Has The Lowest Priority , And Smallest Size Between Different Heading Levels...&lt;/H6&gt;</p>
 
+<div align="center">
+  <table>
+    <tr>
+      <td colspan="2" align="center">
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%207/DifferentHTMLHeadingsLevels/DifferentHTMLHeadingLevelsImages/DifferentHTMLHeadingLevels.jpeg" width="400" />
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%207/DifferentHTMLHeadingsLevels/DifferentHTMLHeadingLevelsImages/DifferentHeadingLevels%20(1).png" width="350" />
+      </td>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%207/DifferentHTMLHeadingsLevels/DifferentHTMLHeadingLevelsImages/DifferentHeadingLevels%20(2).png" width="350" />
+      </td>
+    </tr>
+  </table>
+</div>
+
 ------------------------------------------------------------------------------------------------------------------------
 
 > [!Important]
@@ -33,3 +51,29 @@
 
 <p align="justify"><strong>07.2)**Different HTML Heading Levels Have A Custom Styling , Or Custom Decorations From Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC To Distinguish And Appear Difference Between Different HTML Heading Levels...</strong></p>
 
+<div align="center">
+  <table>
+    <tr>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%207/DifferentHTMLHeadingsLevels/DifferentHTMLHeadingLevelsImages/UAStyleSheet%20H(1).png" width="200" height="200" />
+      </td>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%207/DifferentHTMLHeadingsLevels/DifferentHTMLHeadingLevelsImages/UAStyleSheet%20H(2).png" width="200" height="200" />
+      </td>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%207/DifferentHTMLHeadingsLevels/DifferentHTMLHeadingLevelsImages/UAStyleSheet%20H(3).png" width="200" height="200" />
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%207/DifferentHTMLHeadingsLevels/DifferentHTMLHeadingLevelsImages/UAStyleSheet%20H(6).png" width="200" height="200" />
+      </td>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%207/DifferentHTMLHeadingsLevels/DifferentHTMLHeadingLevelsImages/UAStyleSheet%20H(4).png" width="200" height="200" />
+      </td>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%207/DifferentHTMLHeadingsLevels/DifferentHTMLHeadingLevelsImages/UAStyleSheet%20H(5).png" width="200" height="200" />
+      </td>
+    </tr>
+  </table>
+</div>
