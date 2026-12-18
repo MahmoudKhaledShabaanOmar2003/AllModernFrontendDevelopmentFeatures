@@ -1,0 +1,3 @@
+# 08)**HTML Syntaxes And Tests:
+
+<p align="justify"><strong>08.1)**The Value Of Different HTML Attributes From The HTML Language Must Be Inside A Double Quotations , Or Single Quotations If The Value Of The HTML Attribute Is More Than One Words , But If The Value Of The HTML Attribute Is Only One Word , You Can Put This Value Without Using Single Quotations , Or Double Quotations , Because If The Value Of Any HTML Attribute From The HTML Language Is More Than One Words , Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC Takes The Frist Word As The Value Of The HTML Attribute , And Makes Other Words As New HTML Attributes...</strong></p>
