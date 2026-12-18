@@ -107,6 +107,10 @@
 
     - <p align="justify">04.4.5.3)**The Viewport Meta Data Appears In The View Page Source Of Your Own HTML Document (Own Web Page)...</p>
 
+      - <p align="justify">04.4.5.4)**Width=Device-Width , This Part Is Mainly Used To Determine The Width Of Your Own HTML Document (Own Web Page) Same Width In Different Screens...</p>
+
+      - <p align="justify">04.4.5.6)**Initial-Scale=1.0 , This Part Controls The Zoom Level Of Different Smart Devices When Using Your Own HTML Document (Own Web Page)...</p>
+
 ---------------------------------------------------------------------------------------------------------------
 
   - <p align="justify">04.4.6)**&lt;META charset="Determine A Specific Characters Encoding..." /></p>
