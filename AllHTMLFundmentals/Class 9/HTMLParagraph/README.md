@@ -10,12 +10,12 @@
   <table>
     <tr>
       <td>
-        <img src="" width="350" />
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%209/HTMLParagraph/HTMLParagraphImages/ParagraphHTMLTag%20(2).png" width="350" />
       </td>
     </tr>
     <tr>
       <td>
-        <img src="" width="350" />
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%209/HTMLParagraph/HTMLParagraphImages/ParagraphHTMLTag%20(1).png" width="350" />
       </td>
     </tr>
   </table>
@@ -26,7 +26,7 @@
 <p align="justify"><strong>09.3)**&lt;P&gt; HTML Tag Has A CSS Custom Styling , Or CSS Custom Decorations From The User Agent Style Sheet (UA Style Sheet) From Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC Like Display Block , Margins From All Directions , And More Styling , Or Decorations...</strong></p>
 
 <div align="center">
-  <img src="" width="350" />
+  <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%209/HTMLParagraph/HTMLParagraphImages/UAStyleSheet.png" width="350" />
 </div>
 
 -------------------------------------------------------------------------------
