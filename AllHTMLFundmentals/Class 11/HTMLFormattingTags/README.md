@@ -202,3 +202,15 @@
 
 > [!Important]
 > <p align="justify"><strong>**Example Of Using &lt;INS&gt; , And &lt;DEL&gt; Like If You Make A Sale For A Product In Your Own HTML Document (Own Web Page) , Then You Should Put The Price Before Saleing Inside &lt;DEL&gt; HTML Tag , And Put The Price After The Saleing Inside &lt;INS&gt; HTML Tag...</strong></p>
+> <div align="center">
+  <table>
+    <tr>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/INSDEL%20(1).png" width="300" />
+      </td>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/INSDEL%20(2).png" width="300" />
+      </td>
+    </tr>
+  </table>
+</div>
