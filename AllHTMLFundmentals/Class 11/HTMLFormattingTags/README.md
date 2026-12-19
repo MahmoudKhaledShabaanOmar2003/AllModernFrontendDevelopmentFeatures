@@ -101,3 +101,28 @@
 > [!Tip]
 > <p align="justify"><strong>The Main Purpose Of Using &lt;SMALL&gt; When You Want To Delete Any Content From Your Own HTML Document (Own Web Page) If This Content Is Not Important , Without Deleting The Content , You Should Add This Content Inside A &lt;SMALL&gt; HTML Tag To Make Your Own HTML Document (Own Web Page) SEO Friendly...</strong></p>
 
+  - <p align="justify">11.2.6)**&lt;MARK&gt; Is A Nested HTML Tag , It Refers To Marked Text , Or Highlighted Text , It Is Mainly Used To Make A Marked Text , Or Highlighted Text In Your Own HTML Document (Own Web Page)...</p>
+
+  <div align="center">
+    <table>
+      <tr>
+        <td>
+          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/MARK%20(1).png" width="300" />
+        </td>
+        <td>
+          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/MARK%20(2).png" width="300" />
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  - <p align="justify"><strong>&lt;SMALL&gt; Has A CSS Custom Styling , Or A CSS Custom Decorations From The User Agent Stylesheet (UA Stylesheet) From Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC Like Display: Inline; Background-Color: mark; color: markText;...</strong></p>
+
+  <div align="center">
+    <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/MARK%20(3).png" width="400" />
+  </div>
+
+> [!Tip]
+> <p align="justify"><strong>**The Main Using Of This In Any Website When Searching For Any Contents In Any Website , It Appears This Contents In Your Own HTML Document (Own Web Page) In A Marked Text , Or Highlighted Text...</strong></p>
+
+--------------------------------------------------------------------------------------------
