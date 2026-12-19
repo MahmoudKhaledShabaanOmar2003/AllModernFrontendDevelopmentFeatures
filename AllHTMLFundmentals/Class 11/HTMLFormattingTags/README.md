@@ -202,7 +202,8 @@
 
 > [!Important]
 > <p align="justify"><strong>**Example Of Using &lt;INS&gt; , And &lt;DEL&gt; Like If You Make A Sale For A Product In Your Own HTML Document (Own Web Page) , Then You Should Put The Price Before Saleing Inside &lt;DEL&gt; HTML Tag , And Put The Price After The Saleing Inside &lt;INS&gt; HTML Tag...</strong></p>
-> <div align="center">
+
+<div align="center">
   <table>
     <tr>
       <td>
@@ -214,3 +215,4 @@
     </tr>
   </table>
 </div>
+
