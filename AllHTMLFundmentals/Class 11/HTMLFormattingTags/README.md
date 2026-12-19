@@ -95,7 +95,7 @@
   - <p align="justify"><strong>&lt;SMALL&gt; Has A CSS Custom Styling , Or A CSS Custom Decorations From The User Agent Stylesheet (UA Stylesheet) From Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC Like Display: Inline; Font-Size: Smaller;...</strong></p>
 
   <div align="center">
-    <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/SMALL%20(1).png" width="400" />
+    <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/SMALL%20(2).png" width="400" />
   </div>
 
 > [!Tip]
