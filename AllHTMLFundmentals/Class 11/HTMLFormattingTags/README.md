@@ -127,3 +127,52 @@
 > <p align="justify"><strong>**The Main Using Of This In Any Website When Searching For Any Contents In Any Website , It Appears This Contents In Your Own HTML Document (Own Web Page) In A Marked Text , Or Highlighted Text...</strong></p>
 
 --------------------------------------------------------------------------------------------
+
+  - <p align="justify">11.2.7)**&lt;U&gt; Is A Nested HTML Tag , It Refers To Underline Text , It Is Mainly Used To Make An Underline Text In Your Own HTML Document (Own Web Page)...</p>
+
+  <div align="center">
+    <table>
+      <tr>
+        <td>
+          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/U%20(1).png" width="300" />
+        </td>
+        <td>
+          <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/U%20(2).png" width="300" />
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  - <p align="justify"><strong>&lt;U&gt; Has A CSS Custom Styling , Or A CSS Custom Decorations From The User Agent Stylesheet (UA Stylesheet) From Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC Like Display: Inline; Text-Decoration: Underline;...</strong></p>
+
+<div align="center">
+  <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/U%20(3).png" width="400" />
+</div>
+
+> [!Important]
+> <p align="justify"><strong>The Main Purpose Of Using Text Is Making An Underline Text In Your Own HTML Document (Own Web Page) , But Now You Should Not Use This HTML Tag , Because It Refers To A Link In Your Own HTML Document (Own Web Page)...</strong></p>
+
+  - <p align="justify">11.2.8)**&lt;INS&gt; Is A Nested HTML Tag , It Refers To Inserted Text , Or Incremented Text In Your Own HTML Document (Own Web Page)...</p>
+
+<div align="center">
+  <table>
+    <tr>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/INS1%20(1).png" width="300" />
+      </td>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/INS1%20(3).png" width="300" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+  - <p align="justify"><strong>**&lt;INS&gt; Has A CSS Custom Styling , Or A CSS Custom Decorations From The User Agent Stylesheet (UA Stylesheet) From Different Browsers Like Google Chrome , Firefox Developer Edition Like Display: Inline; Text-Decoration: Underline;...</strong></p>
+
+  <div align="center">
+    <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/INS1%20(2).png" width="400" />
+  </div>
+
+> [!Tip]
+> <p align="justify"><strong>**The Main Purpose Of Using &lt;INS&gt; Is Knowing Different Users Of Your Own HTML Document (Own Web Page) That It Is An Inserted Text In Your Own HTML Document (Own Web Page) To Make Your Own HTML Document (Own Web Page) SEO Friendly....</strong></p>
+
