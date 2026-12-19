@@ -176,3 +176,29 @@
 > [!Tip]
 > <p align="justify"><strong>**The Main Purpose Of Using &lt;INS&gt; Is Knowing Different Users Of Your Own HTML Document (Own Web Page) That It Is An Inserted Text In Your Own HTML Document (Own Web Page) To Make Your Own HTML Document (Own Web Page) SEO Friendly....</strong></p>
 
+  - <p align="justify">11.2.9)**&lt;DEL&gt; Is A Nested HTML Tag , It Refers To A Deleted Text , It Is Mainly Used To Make A Deleted Text In Your Own HTML Document (Own Web Page)...</p>
+
+<div align="center">
+  <table>
+    <tr>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/DEL%20(1).png" width="300" />
+      </td>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/DEL%20(2).png" width="300" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+  - <p align="justify"><strong>&lt;DEL&gt; Has A CSS Custom Styling , Or A CSS Custom Decorations From The User Agent Stylesheet (UA Stylesheet) From Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC Like Display: Inline; Text-Decoration: Line-Through;...</strong></p>
+
+<div align="center">
+  <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/DEL%20(3).png" width="400" />
+</div>
+
+> [!Tip]
+> <p align="justify"><strong>**The Main Purpose Of Using &lt;DEL&gt; Is Knowing Different Users Of Your Own HTML Document (Own Web Page) That This Content Is Deleted From Your Own HTML Document (Own Web Page) To Make Your Own HTML Document (Own Web Page) SEO Friendly...</strong></p>
+
+> [!Important]
+> <p align="justify"><strong>**Example Of Using &lt;INS&gt; , And &lt;DEL&gt; Like If You Make A Sale For A Product In Your Own HTML Document (Own Web Page) , Then You Should Put The Price Before Saleing Inside &lt;DEL&gt; HTML Tag , And Put The Price After The Saleing Inside &lt;INS&gt; HTML Tag...</strong></p>
