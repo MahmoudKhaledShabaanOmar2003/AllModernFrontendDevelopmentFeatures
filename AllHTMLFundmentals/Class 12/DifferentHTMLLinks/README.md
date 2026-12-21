@@ -40,16 +40,24 @@
 <div align="center">
   <table>
     <tr>
-      <td colspan="2">
-        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2012/DifferentHTMLLinks/DifferentHTMLLinksImages/DifferentHTMLLinks1.png" width="1000" />
+      <td colspan="3">
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2012/DifferentHTMLLinks/DifferentHTMLLinksImages/DifferentHTMLLinks1.png" width="600" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center" colspan="3">
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2012/DifferentHTMLLinks/DifferentHTMLLinksImages/DifferentHTMLLinks.png" width="300" />
       </td>
     </tr>
     <tr>
       <td>
-        <img src="" width="750" />
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2012/DifferentHTMLLinks/DifferentHTMLLinksImages/Result%20(1).png" width="200" />
       </td>
       <td>
-        <img src="" width="250" />
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2012/DifferentHTMLLinks/DifferentHTMLLinksImages/Result%20(2).png" width="200" />
+      </td>
+      <td>
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2012/DifferentHTMLLinks/DifferentHTMLLinksImages/Result%20(3).png" width="200" />
       </td>
     </tr>
   </table>
