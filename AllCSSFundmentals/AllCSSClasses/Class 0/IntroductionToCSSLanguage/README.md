@@ -14,10 +14,10 @@
   <table>
     <tr>
       <td>
-        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllCSSFundmentals/AllCSSClasses/Class%200/IntroductionToCSSLanguage/IntroductionToCSSLanguageImages/CSSImage2.png" width="300" height="300" />
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllCSSFundmentals/AllCSSClasses/Class%200/IntroductionToCSSLanguage/IntroductionToCSSLanguageImages/CSSImage2.jpeg" width="300" height="300" />
       </td>
       <td>
-        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllCSSFundmentals/AllCSSClasses/Class%200/IntroductionToCSSLanguage/IntroductionToCSSLanguageImages/CSSImage3.png" width="300" height="300" />
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllCSSFundmentals/AllCSSClasses/Class%200/IntroductionToCSSLanguage/IntroductionToCSSLanguageImages/CSSImage3.jpeg" width="300" height="300" />
       </td>
     </tr>
     <tr align="center">
