@@ -10,6 +10,9 @@
        
         - <p align="justify">01.1.1.1.2)**rel: It Is An Element HTML Attribute , It Refers To Related To , Or Relationship , It Is Mainly Used To Determine The Relationship Between Your Own HTML Document File , And External CSS Codes File...</p>
 
+
 > [!Important]
-> ff
-        - dsdsds
+> <p align="justify">**The Value Of The REL HTML Attribute When Importing External CSS Codes File , You Must Be stylesheet...</p>
+> <p align="justify">All Letters Of The stylesheet Keyword Must Be Like This Without Any Capital Letters , Or Any Spaces...</p>
+
+  - <p align="justify">&lt;STYLE&gt; Is A Nested HTML Tag , It Is Mainly Used Inside &lt;HEAD&gt; HTML Tag In Your Own HTML Document (Own Web Page) To Add Different Internal CSS Codes For Your Own HTML Document (Own Web Page)</p>
