@@ -37,4 +37,20 @@
    
     - <p align="justify"><strong>12.2.3.5)**If You Want To Add A Link To Contact With Phone Number , You Must Use This Method Like: <br />&lt;A href="contactto:+0201062936323" title="Contact Me" target="_blank&gt;Contact Me...&lt;/A&gt;</strong></p>
    
-  
+<div align="center">
+  <table>
+    <tr>
+      <td colspan="2">
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2012/DifferentHTMLLinks/DifferentHTMLLinksImages/DifferentHTMLLinks1.png" width="1000" />
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="" width="750" />
+      </td>
+      <td>
+        <img src="" width="250" />
+      </td>
+    </tr>
+  </table>
+</div>
