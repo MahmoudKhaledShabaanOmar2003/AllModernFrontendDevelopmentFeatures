@@ -191,3 +191,21 @@
   </tr>
 </table>
 
+<p align="justify"><strong>14.9)**If You Want To Make A Description List (&lt;DL&gt;) In Your Own HTML Document (Own Web Page) Then You Should Use (&lt;DL&gt; HTML Tag) From The HTML Language... <br />, And There Are Some HTML Tags , You Must Use Inside &lt;DL&gt; HTML Tag To Make A Professional Description List In Your Own HTML Document (Own Web Page) Like: </strong></p>
+
+  - <p align="justify"><strong>14.9.1)**&lt;DL&gt; Is A Nested HTML Tag , It Is Mainly Used To Make The Structure Of The Description List In Your Own HTML Document (Own Web Page)&lt;/DL&gt;...</strong></p>
+
+  - <p align="justify"><strong>14.9.2)**&lt;DT&gt; Is A Nested HTML Tag , It Is Mainly Used To Make A Description Term Inside The Description List In Your Own HTML Document (Own Web Page)...&lt;/DT&gt;</strong></p>
+
+  - <p align="justify"><strong>14.9.3)**&lt;DD&gt; Is A Nested HTML Tag , It Is Mainly Used To Make A Description Of The Term For The Term In The Description List In Your Own HTML Document (Own Web Page)...&lt;/DD&gt;</strong></p>
+
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/DL%20(1).png" width="250" height="250" />
+    </td>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/DL%20(2).png" width="250" height="250" />
+    </td>
+  </tr>
+</table>
