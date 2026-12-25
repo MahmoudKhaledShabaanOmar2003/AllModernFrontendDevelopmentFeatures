@@ -78,7 +78,7 @@
 <table align="center">
   <tr>
     <td>
-      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/OL%20(1).png" width="250" height="250" />
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/OL%20(2).png" width="250" height="250" />
     </td>
     <td>
       <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/OL%20(1).png" width="250" height="250" />
