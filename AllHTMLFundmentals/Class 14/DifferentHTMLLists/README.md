@@ -1,4 +1,4 @@
-# 14)**Different HTML Lists:
+<img width="111" height="83" alt="image" src="https://github.com/user-attachments/assets/932919a2-d154-4c39-adf2-7107610b6db2" /># 14)**Different HTML Lists:
 
 <p align="justify"><strong>14.1)**If You Want To Make An Unordered List In Your Own HTML Document (Own Web Page) , Then You Should Use &lt;UL&gt; HTML Tag From The HTML Language...</strong></p>
 
@@ -8,20 +8,39 @@
 
     - <p align="justify"><strong>**&lt;LI&gt; Is A Nested HTML Tag , It Is Mainly Used To Add Different Items In The Unordered List In Your Own HTML Document (Own Web Page)...&lt;/LI&gt;</strong></p>
 
-<p align="justify"><strong>14.3)**&lt;UL&gt; Has A CSS Custom Styling , Or A CSS Custom Decorations From The User Agent Stylesheet (UA Stylesheet) From Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC...</strong></p>
+<p align="justify"><strong>14.3)**&lt;UL&gt; Has A CSS Custom Styling , Or A CSS Custom Decorations From The User Agent Stylesheet (UA Stylesheet) From Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC... Like Display: Block; List-Style-Type: DISC;...</strong></p>
 
 <table align="center">
   <tr>
     <td>
-      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/UL%20(3).png" width="200" height="150" />
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/UL%20(2).png" width="200" height="150" />
     </td>
     <td>
-      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/UL%20(2).png" width="200" height="150" />
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/UL%20(3).png" width="200" height="150" />
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
       <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/UL%20(1).png" width="400" height="300" />
+    </td>
+  </tr>
+</table>
+
+<p align="justify"><strong>14.4)**There Are Different Types Of The Unordered List Like:</strong></p>
+
+  - <p align="justify"><strong>14.4.1)**&lt;UL type="disc"&gt; , It Is Mainly Used To Make An Unordered List By Using Disc Style Type... , It Is The Default Value Of The List Style Type Of The Unordered List...&lt;/UL&gt;</strong></p>
+  
+  - <p align="justify"><strong>14.4.2)**&lt;UL type="circle"&gt; , It Is Mainly Used To Make An Unordered List By Using Circle Style Type...&lt;/UL&gt;</strong></p>
+
+  - <p align="square"><strong>14.4.3)**&lt;UL type="square"&gt; , It Is Mainly Used To Make An Ordered List By Using Square Style Type...&lt;/UL&gt;</strong></p>
+
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/UL%20(2).png" width="300" height="300" />
+    </td>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/UL%20(3).png" width="300" height="300" />
     </td>
   </tr>
 </table>
