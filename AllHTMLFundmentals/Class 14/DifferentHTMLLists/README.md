@@ -1,4 +1,4 @@
-<img width="236" height="167" alt="Screenshot 2026-12-25 092608" src="https://github.com/user-attachments/assets/cca209a2-ec93-4b64-a196-19cd3f5da152" /># 14)**Different HTML Lists:
+# 14)**Different HTML Lists:
 
 <p align="justify"><strong>14.1)**If You Want To Make An Unordered List In Your Own HTML Document (Own Web Page) , Then You Should Use &lt;UL&gt; HTML Tag From The HTML Language...</strong></p>
 
