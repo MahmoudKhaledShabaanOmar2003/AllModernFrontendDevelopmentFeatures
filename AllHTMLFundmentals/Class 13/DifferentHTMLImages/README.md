@@ -46,3 +46,6 @@
 
 > [!Tip]
 > <p align="justify"><strong>&lt;IMG /&gt; HTML Tag Should Not Determine The Width , And The Height Of The Image In The Same Time To Keep The Aspect Ration Of The Image In Your Own HTML Document (Own Web Page)...</strong></p>
+
+> [!Important]
+> <p align="justify"><strong>If You Want To Get The Extension Of The Image , Then You Should Go To The View At The Frist , Go To The Show At The Second , And Finally Go To File Name Extension...</strong></p>
