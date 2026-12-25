@@ -26,6 +26,21 @@
    
   - <p align="justify"><strong>13.3.5)**Loading: It Is Element HTML Attribute , It Is Mainly Used With &lt;IMG /&gt; , And &lt;IFRAMES&gt; To Specify When Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC Loads Different External Resources... ,<br />And There Are Different Values Of The Loading HTML Attribute Like: </strong></p>
 
+    - <p align="justify"><strong>13.3.5.1)**Loading="lazy": It Delays Loading The Image Until It Is Close To Entering The User Viewport...</strong></p>
+   
+    - <p align="justify"><strong>13.3.5.2)**Loading="eager": It Is Mainly Used To Load The Image , Or IFrames Immediately...</strong></p>
+
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2013/DifferentHTMLImages/DifferentImages/Image%20(1).png" width="600" height="400" />
+    </td>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2013/DifferentHTMLImages/DifferentImages/Image%20(2).png" width="600" height="400" />
+    </td>
+  </tr>
+</table>
+
 > [!Important]
 > <p align="justify"><strong>&lt;IMG /&gt; HTML Tag Is Not An Block HTML Tag , Or InLine HTML Tag , But It Is Replacement HTML Tag , Because Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC Does Not Know The Width , Or The Height Of The Image Before Loading The Image In Your Own HTML Document (Own Web Page)...</strong></p>
 
