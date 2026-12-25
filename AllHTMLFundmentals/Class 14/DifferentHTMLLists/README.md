@@ -69,7 +69,7 @@
 
 <p align="justify"><strong>14.5)**If You Want To Make An Ordered List In Your Own HTML Document (Own Web Page) , Then You Should Use &lt;OL&gt; In Your Own HTML Document (Own Web Page)...</strong></p>
 
-<p align="justify"><strong>14.6)**&lt;OL&gt; Is A Nested HTML Tag , It Is Mainly Used To Make An Ordered List In Your Own HTML Document (Own Web Page)...</strong></p>
+  - <p align="justify"><strong>**&lt;OL&gt; Is A Nested HTML Tag , It Is Mainly Used To Make An Ordered List In Your Own HTML Document (Own Web Page)...</strong></p>
 
-<p align="justify"><strong>14.7)**If You Want To Add Different List Items In The Ordered List In Your own HTML Document (Own Web Page) , Then You Should Use &lt;LI&gt; HTML Tag From The HTML Language...</strong></p>
+    - <p align="justify"><strong>**If You Want To Add Different List Items In The Ordered List In Your own HTML Document (Own Web Page) , Then You Should Use &lt;LI&gt; HTML Tag From The HTML Language...</strong></p>
 
