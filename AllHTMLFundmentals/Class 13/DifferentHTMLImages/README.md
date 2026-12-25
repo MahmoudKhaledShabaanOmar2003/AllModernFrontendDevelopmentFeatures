@@ -24,6 +24,6 @@
 
       - <p align="justify"><strong>13.3.5)**&lt;IMG src="The Full Path Of The Source Of The Image... alt="It Is Image..." width="Specify The Width Of The Image..." height="Specify The Height Of The Image..." /&gt;</strong></p>
    
-  - <p align="justify"><strong>13.3.5)**Loading: It Is Element HTML Attribute , It Is Mainly Used With &lt;IMG /&gt; , And &lt;IFRAMES&gt; To Specify When Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC Loads Different External Resources...</strong></p>
+  - <p align="justify"><strong>13.3.5)**Loading: It Is Element HTML Attribute , It Is Mainly Used With &lt;IMG /&gt; , And &lt;IFRAMES&gt; To Specify When Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC Loads Different External Resources... ,<br />And There Are Different Values Of The Loading HTML Attribute Like: </strong></p>
 
-      - <p align="justify
+      - <p align="justify"><strong>13.3.6)**</strong></p>
