@@ -115,14 +115,52 @@
 
     - <p align="justify"><strong>14.8.2.1)**Type="A": It Is Mainly Used To Order Different List Items By Using Capital English Alphabetic Characters In Your Own HTML Document (Own Web Page)...</strong></p>
    
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/OL%20(6).png" width="250" height="250" />
+    </td>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/OL%20(5).png" width="250" height="250" />
+    </td>
+  </tr>  
+</table>
 
-    - <p align="justify"><strong>14.8.2.2)**Type="a": It Is Mainly Used To Order Different List Items By Using Small English Alphabetic Characters In Your Own HTML Document (Own Web Page)...</strong></p>
+   - <p align="justify"><strong>14.8.2.2)**Type="a": It Is Mainly Used To Order Different List Items By Using Small English Alphabetic Characters In Your Own HTML Document (Own Web Page)...</strong></p>
    
+<table>
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/OL%20(7).png" width="250" height="250" />
+    </td>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/OL%20(8).png" width="250" height="250" />
+    </td>
+  </tr>
+</table>
 
-    - <p align="justify"><strong>14.8.2.3)**Type="I": It Is Mainly Used To Order Different List Items By Using Capital Romanic Characters In Your Own HTML Document (Own Web Page)...</strong></p>
-   
+   - <p align="justify"><strong>14.8.2.3)**Type="I": It Is Mainly Used To Order Different List Items By Using Capital Romanic Characters In Your Own HTML Document (Own Web Page)...</strong></p>
 
-    - <p align="justify"><strong>14.8.2.4)**Type="i": It Is Mainly Used To Order Different List Items By Using Small Romanic Characters In Your Own HTML Document (Own Web Page)...</strong></p>
-   
+   <table>
+     <tr>
+       <td>
+         <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/OL%20(13).png" width="250" height="250" />
+       </td>
+       <td>
+         <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/OL%20(12).png" width="250" height="250" />
+       </td>
+     </tr>
+   </table>
 
-  - 
+   - <p align="justify"><strong>14.8.2.4)**Type="i": It Is Mainly Used To Order Different List Items By Using Small Romanic Characters In Your Own HTML Document (Own Web Page)...</strong></p>
+
+   <table align="Center">
+     <tr>
+       <td>
+         <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/OL%20(13).png" width="250" height="250" />
+       </td>
+       <td>
+         <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/OL%20(10).png" width="250" height="250" />
+       </td>
+     </tr>
+   </table>
