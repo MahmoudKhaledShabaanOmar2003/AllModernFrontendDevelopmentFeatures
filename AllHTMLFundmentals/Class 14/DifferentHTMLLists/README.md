@@ -113,7 +113,7 @@
 
   - <p align="justify"><strong>14.8.2)**Type: Is A Global HTML Attribute , That It Is Mainly Used To Determine The Type Of List Items Of The Ordered List In Your Own HTML Document (Own Web Page) Like: </strong></p>
 
-    - <p align="justify"><strong>14.8.2.1)**Type="A": It Is Mainly Used To Order Different List Items By Using Capital English Alphabetic Characters In Your Own HTML Document (Own Web Page)...</strong></p>
+   - <p align="justify"><strong>14.8.2.1)**Type="A": It Is Mainly Used To Order Different List Items By Using Capital English Alphabetic Characters In Your Own HTML Document (Own Web Page)...</strong></p>
    
 <table align="center">
   <tr>
@@ -164,3 +164,30 @@
        </td>
      </tr>
    </table>
+
+  - <p align="justify"><strong>14.8.3)**Start: It Is An Element HTML Attribute , It Is Mainly Used To Specify The Starting Of The Ordering Of Different Items From The List , It Refers To The Starting From The Position... , It Only Accepts Positive Numeric Characters Only...</strong></p>
+
+<table>
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/OL%20(15).png" width="250" height="250" />
+    </td>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/OL%20(16).png" width="250" height="250" />
+    </td>
+  </tr>
+</table>
+
+  - <p align="justify"><strong>14.8.4)**Value: It Is An Element HTML Attribute , It Is Mainly Used To Specify The Starting Of The Ordering Of Different Items From The List , Also </strong></p>
+
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/OL%20(17).png" width="250" height="250" />
+    </td>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/OL%20(18).png" width="250" height="250" />
+    </td>
+  </tr>
+</table>
+
