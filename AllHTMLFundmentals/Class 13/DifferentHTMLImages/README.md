@@ -26,4 +26,8 @@
    
   - <p align="justify"><strong>13.3.5)**Loading: It Is Element HTML Attribute , It Is Mainly Used With &lt;IMG /&gt; , And &lt;IFRAMES&gt; To Specify When Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC Loads Different External Resources... ,<br />And There Are Different Values Of The Loading HTML Attribute Like: </strong></p>
 
-      - <p align="justify"><strong>13.3.6)**</strong></p>
+> [!Important]
+> <p align="justify"><strong>&lt;IMG /&gt; HTML Tag Is Not An Block HTML Tag , Or InLine HTML Tag , But It Is Replacement HTML Tag , Because Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC Does Not Know The Width , Or The Height Of The Image Before Loading The Image In Your Own HTML Document (Own Web Page)...</strong></p>
+
+> [!Tip]
+> <p align="justify"><strong>&lt;IMG /&gt; HTML Tag Should Not Determine The Width , And The Height Of The Image In The Same Time To Keep The Aspect Ration Of The Image In Your Own HTML Document (Own Web Page)...</strong></p>
