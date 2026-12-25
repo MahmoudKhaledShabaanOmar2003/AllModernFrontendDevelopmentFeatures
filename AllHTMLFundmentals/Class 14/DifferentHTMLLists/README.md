@@ -69,7 +69,60 @@
 
 <p align="justify"><strong>14.5)**If You Want To Make An Ordered List In Your Own HTML Document (Own Web Page) , Then You Should Use &lt;OL&gt; In Your Own HTML Document (Own Web Page)...</strong></p>
 
-  - <p align="justify"><strong>**&lt;OL&gt; Is A Nested HTML Tag , It Is Mainly Used To Make An Ordered List In Your Own HTML Document (Own Web Page)...</strong></p>
+<p align="justify"><strong>14.6)**&lt;OL&gt; Is A Nested HTML Tag , It Is Mainly Used To Make An Ordered List In Your Own HTML Document (Own Web Page)...</strong></p>
 
-    - <p align="justify"><strong>**If You Want To Add Different List Items In The Ordered List In Your own HTML Document (Own Web Page) , Then You Should Use &lt;LI&gt; HTML Tag From The HTML Language...</strong></p>
+  - <p align="justify"><strong>**If You Want To Add Different List Items In The Ordered List In Your own HTML Document (Own Web Page) , Then You Should Use &lt;LI&gt; HTML Tag From The HTML Language...</strong></p>
 
+    - <p align="justify">&lt;LI&gt; Is A Nested HTML Tag , It Is Mainly Used To Add Different List Items In Your Own HTML Document (Own Web Page)...&lt;/LI&gt;</p>
+   
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/OL%20(1).png" width="250" height="250" />
+    </td>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/OL%20(1).png" width="250" height="250" />
+    </td>
+  </tr>
+</table>
+   
+<p align="justify"><strong>14.7)**&lt;OL&gt; Has A CSS Custom Styling , Or A CSS Custom Decorations From The User Agent Stylesheet (UA Stylesheet) From Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC Like Display: Block; List-Style-Type: Decimal;...</strong></p>
+
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/OL.png" width="400" height="300" />
+    </td>
+  </tr>
+</table>
+
+<p align="justify"><strong>14.8)**There Are Different HTML Attributes , You Should Use Inside &lt;OL&gt; HTML Tag Like:</strong></p>
+
+  - <p align="justify"><strong>14.8.1)**Reserved: Is An Element HTML Attribute , It Is Mainly Used To Reverse The Ordering Of The Order Of Different List Items From The Ordered List In Your Own HTML Document (Own Web Page)...</strong></p>
+
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/OL%20(3).png" width="250" height="250" />
+    </td>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/OL%20(4).png" width="250" height="250" />
+    </td>
+  </tr>
+</table>
+
+  - <p align="justify"><strong>14.8.2)**Type: Is A Global HTML Attribute , That It Is Mainly Used To Determine The Type Of List Items Of The Ordered List In Your Own HTML Document (Own Web Page) Like: </strong></p>
+
+    - <p align="justify"><strong>14.8.2.1)**Type="A": It Is Mainly Used To Order Different List Items By Using Capital English Alphabetic Characters In Your Own HTML Document (Own Web Page)...</strong></p>
+   
+
+    - <p align="justify"><strong>14.8.2.2)**Type="a": It Is Mainly Used To Order Different List Items By Using Small English Alphabetic Characters In Your Own HTML Document (Own Web Page)...</strong></p>
+   
+
+    - <p align="justify"><strong>14.8.2.3)**Type="I": It Is Mainly Used To Order Different List Items By Using Capital Romanic Characters In Your Own HTML Document (Own Web Page)...</strong></p>
+   
+
+    - <p align="justify"><strong>14.8.2.4)**Type="i": It Is Mainly Used To Order Different List Items By Using Small Romanic Characters In Your Own HTML Document (Own Web Page)...</strong></p>
+   
+
+  - 
