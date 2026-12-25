@@ -167,7 +167,7 @@
 
   - <p align="justify"><strong>14.8.3)**Start: It Is An Element HTML Attribute , It Is Mainly Used To Specify The Starting Of The Ordering Of Different Items From The List , It Refers To The Starting From The Position... , It Only Accepts Positive Numeric Characters Only...</strong></p>
 
-<table>
+<table align="center">
   <tr>
     <td>
       <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2014/DifferentHTMLLists/DifferentHTMLListsImages/OL%20(15).png" width="250" height="250" />
