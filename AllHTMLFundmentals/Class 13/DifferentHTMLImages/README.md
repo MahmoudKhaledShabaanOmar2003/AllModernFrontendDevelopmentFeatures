@@ -12,4 +12,18 @@
 
       - <p align="justify"><strong>&lt;IMG src="https://elzero.org/courses/cpp/image" /&gt;</strong></p>
 
-  - <p align="justify"><strong>13.3.2)**ALT: It Is Element HTML Attribute , It Refers To The Alternative Text </strong></p>
+  - <p align="justify"><strong>13.3.2)**ALT: It Is Element HTML Attribute , It Refers To The Alternative Text Of The Image In Your Own HTML Document (Own Web Page) , It Appears If The Image Does Not Appear In Your Own HTML Document For Any Reason Like Error In The Full Path Of The Image That You Want To Add In Your Own HTML Document (Own Web Page) , But If The Image Appears In Your Own HTML Document (Own Web Page) Then The ALT (Alternative Text) Does Not Appear In Your Own HTML Document (Own Web Page)... </strong></p>
+
+      - <p align="justify"><strong>&lt;IMG src="Full Path Of The Source Of The Image..." alt="It Is Image..." /&gt;</strong></p>
+
+  - <p align="justify"><strong>13.3.3)**Width: It Is A Global HTML Attribute , It Is Mainly Used To Specify The Width Of The Image In Your Own HTML Document (Own Web Page)...</strong></p>
+
+      - <p align="justify"><strong>&lt;IMG src="The Full Path Of The Source Of The Image" alt="It Is Image..." width="Specify The Width Of The Image..." /&gt;</strong></p>
+
+  - <p align="justify"><strong>13.3.4)**Height: It Is A Global HTML Attribute , It Is Mainly Used To Specify The Height Of The Image In Your Own HTML Document (Own Web Page)...</strong></p>
+
+      - <p align="justify"><strong>13.3.5)**&lt;IMG src="The Full Path Of The Source Of The Image... alt="It Is Image..." width="Specify The Width Of The Image..." height="Specify The Height Of The Image..." /&gt;</strong></p>
+   
+  - <p align="justify"><strong>13.3.5)**Loading: It Is Element HTML Attribute , It Is Mainly Used With &lt;IMG /&gt; , And &lt;IFRAMES&gt; To Specify When Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC Loads Different External Resources...</strong></p>
+
+      - <p align="justify
