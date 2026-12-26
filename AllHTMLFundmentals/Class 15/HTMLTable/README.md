@@ -27,7 +27,8 @@
 
 > [!Warning]
 > <p align="justify"><strong>**This Structure Of The Table Is Not The Best Structure , Because When Replacing The Position Of Different Table Fields Like Heading , Body , Footer Of The Table , The Table Appears For The User Of Your Own HTML Document (Own Web Page) In An Error Way...</strong></p>
-> <table align="center">
+
+<table align="center">
   <tr>
     <td>
       <img src="" width="400" />
