@@ -19,10 +19,55 @@
       <td>
         <img src="" width="400" />
       </td>
-    </tr>
-    <tr>
       <td>
         <img src="" width="400" />
       </td>
     </tr>
   </table> 
+
+> [!Warning]
+> <p align="justify"><strong>**This Structure Of The Table Is Not The Best Structure , Because When Replacing The Position Of Different Table Fields Like Heading , Body , Footer Of The Table , The Table Appears For The User Of Your Own HTML Document (Own Web Page) In An Error Way...</strong></p>
+> <table align="center">
+  <tr>
+    <td>
+      <img src="" width="400" />
+    </td>
+    <td>
+      <img src="" width="400" />
+    </td>
+  </tr>
+</table>
+
+  - <p align="justify"><strong>15.2.3)**By Using &lt;THEAD&gt; , &lt;TBODY&gt; , &lt;TFOOT&gt; With &lt;TR&gt; , &lt;TH&gt; , And Finally &lt;TD&gt; Like:</strong></p>
+
+    - <p align="justify"><strong>15.2.3.1)**&lt;THEAD&gt; Is A Nested HTML Tag , It Refers To The Table Head , It Is Mainly Used To Make A Table Head Inside The Table In Your Own HTML Document (Own Web Page)...&lt;/THEAD&gt;</strong></p>
+
+    - <p align="justify"><strong>15.2.3.2)**&lt;TBODY&gt; Is A Nested HTML Tag , It Refers To The Table Body , It Is Mainly Used To Make A Table Body Inside The Table In Your Own HTML Document (Own Web Page)...&lt;/TBODY&gt;</strong></p>
+   
+    - <p align="justify"><strong>15.2.3.3)**&lt;TFOOT&gt; Is A Nested HTML Tag , It Refers To The Table Footer , It Is Mainly Used To Make A Table Footer Inside The Table In Your Own HTML Document (Own Web Page)...&lt;/TFOOT&gt;</strong></p>
+
+<table align="center">
+  <tr>
+    <td>
+      <img src="" width="400" />
+    </td>
+    <td>
+      <img src="" width="400" />
+    </td>
+  </tr>
+</table>
+
+> [!Tip]
+> <p align="justify"><strong>**This Structure Of The Table Is The Best Structure Of The Table In Your Own HTML Document (Own Web Page) , Because When Replacement Of Different Fields Of The Table , Appear When Rendering , Or Archiving Your Own HTML Document (Own Web Page) In The Best Way In The True Ordering Of The Table In Your Own HTML Document (Own Web Page)...</strong>
+</p>
+> <table align="center">
+  <tr>
+    <td>
+      <img src="" width="400" />
+    </td>
+    <td>
+      <img src="" width="400" />
+    </td>
+  </tr>
+</table>
+
