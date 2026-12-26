@@ -73,3 +73,5 @@
   </tr>
 </table>
 
+### 15.3)**There Are Some HTML Attributes , You Can Use Inside &lt;TABLE&gt; , &lt;TR&gt; , And &lt;TD&gt; In The Table In Your Own HTML Document (Own Web Page) Like:
+
