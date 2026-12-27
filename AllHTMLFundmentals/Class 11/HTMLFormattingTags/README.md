@@ -216,3 +216,61 @@
   </table>
 </div>
 
+  - <p align="justify"><strong>11.2.10)**&lt;SUB&gt; Is A Nested HTML Tag , It Is Mainly Used To Make A Sub Script Text In Your Own HTML Document (Own Web Page)...&lt;/SUB&gt;</strong></p>
+
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/SUB%20(1).png" width="300" />
+    </td>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/SUB%20(2).png" width="300" />
+    </td>
+  </tr>
+</table>  
+
+  - <p align="justify"><strong>**&lt;SUB&gt; Has A CSS Custom Styling , Or A CSS Custom Decorations From The User Agent Stylesheet (UA Stylesheet) From Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC Like Display: Inline; Vertical-Align: SUB; And More...</strong></p>
+
+<table>
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/SUB%20(3).png" width="400" />
+    </td>
+  </tr>
+</table>
+
+  - <p align="justify"><strong>11.2.11)**&lt;SUP&gt; Is A Nested HTML Tag , It Is Mainly Used To Make A Super Script Text In Your Own HTML Document (Own Web Page)...&lt;/SUP&gt;</strong></p>
+
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/SUP%20(1).png" width="300" />
+    </td>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/SUP%20(2).png" width="300" />
+    </td>
+  </tr>
+</table>
+
+  - <p align="justify"><strong>**&lt;SUP&gt; Has A CSS Custom Styling , Or A CSS Custom Decorations From The User Agent Stylesheet (UA Stylesheet) From Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC Like Display: Inline; Vertical-Align: Super; And More...</strong></p>
+
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/SUP%20(3).png" width="400" />
+    </td>
+  </tr>
+</table>
+
+### Different HTML Formatting Tags From The HTML Language:
+
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/DifferentHTMLFormattingElements%20(1).png" width="500" />
+    </td>
+    <td>
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/DifferentHTMLFormattingElements%20(2).png" width="500" />
+    </td>
+  </tr>
+</table>
