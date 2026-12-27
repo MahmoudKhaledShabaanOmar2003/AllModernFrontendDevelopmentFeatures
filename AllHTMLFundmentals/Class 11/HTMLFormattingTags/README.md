@@ -231,7 +231,7 @@
 
   - <p align="justify"><strong>**&lt;SUB&gt; Has A CSS Custom Styling , Or A CSS Custom Decorations From The User Agent Stylesheet (UA Stylesheet) From Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC Like Display: Inline; Vertical-Align: SUB; And More...</strong></p>
 
-<table>
+<table align="center">
   <tr>
     <td>
       <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/SUB%20(3).png" width="400" />
@@ -247,7 +247,7 @@
       <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/SUP%20(1).png" width="300" />
     </td>
     <td>
-      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/SUP%20(2).png" width="300" />
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/SUP%20(3).png" width="300" />
     </td>
   </tr>
 </table>
@@ -257,7 +257,7 @@
 <table align="center">
   <tr>
     <td>
-      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/SUP%20(3).png" width="400" />
+      <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/SUP%20(2).png" width="400" />
     </td>
   </tr>
 </table>
@@ -269,7 +269,9 @@
     <td>
       <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/DifferentHTMLFormattingElements%20(1).png" width="500" />
     </td>
-    <td>
+  </tr>
+  <tr>
+        <td>
       <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2011/HTMLFormattingTags/DifferentHTMLFormattingTagsImages/DifferentHTMLFormattingElements%20(2).png" width="500" />
     </td>
   </tr>
