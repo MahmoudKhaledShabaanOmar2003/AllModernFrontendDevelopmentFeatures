@@ -40,8 +40,8 @@
 <div align="center">
   <table>
     <tr>
-      <td colspan="3">
-        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2012/DifferentHTMLLinks/DifferentHTMLLinksImages/DifferentHTMLLinks1.png" width="600" />
+      <td colspan="3" align="center">
+        <img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2012/DifferentHTMLLinks/DifferentHTMLLinksImages/DifferentHTMLLinks1.png" width="500" />
       </td>
     </tr>
     <tr>
