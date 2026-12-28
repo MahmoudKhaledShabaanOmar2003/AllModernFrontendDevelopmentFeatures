@@ -62,3 +62,7 @@
     </tr>
   </table>
 </div>
+
+> [!Important]
+> <p align="justify"><strong>&lt;A&gt; Has A CSS Custom Styling , Or A CSS Custom Decorations From The User Agent Stylesheet (UA Stylesheet) From Different Browsers Like Google Chrome , Firefox Developer Edition , Or ETC Like Display: Inline; Text-Decoration: Underline; Cursor: Pointer; And More...</strong></p>
+> <div align="center"><img src="https://github.com/MahmoudKhaledShabaanOmar2003/AllModernFrontendDevelopmentFeatures/blob/main/AllHTMLFundmentals/Class%2012/DifferentHTMLLinks/DifferentHTMLLinksImages/UA1%20(3).png" width="400" /></div>
